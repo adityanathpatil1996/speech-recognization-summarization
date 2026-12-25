@@ -1,0 +1,6 @@
+python-dotenv
+numpy
+torch==2.16.0
+openai-whisper
+transformers
+sentencepiece

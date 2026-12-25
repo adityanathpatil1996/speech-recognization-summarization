@@ -1,0 +1,43 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.*
+
+# Model weights and downloaded models
+models/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.h5
+*.msgpack
+
+# Hugging Face cache
+.cache/
+.cache/huggingface/
+
+# Whisper cache
+.cache/whisper/
+
+# Logs
+logs/*.log
+
+# Windows downloaded-file metadata
+*:Zone.Identifier
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
